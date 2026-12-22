@@ -12,3 +12,7 @@ Geospatial AI enthusiast with a soft spot for open source. After the startup rol
 - [torchgeo](https://github.com/torchgeo/torchgeo/pulls?q=is%3Apr+author%3Ahkristen+is%3Amerged): the ChangeViT model, multiclass change detection, the OSCD100 dataset and the change detection tutorial, plus a GeoTIFF writer callback and fixes
 - [terratorch](https://github.com/torchgeo/terratorch/pull/1134): fixed Clay 1.5 for downstream tasks (segmentation, regression, classification)
 - [isaaccorley/skills](https://github.com/isaaccorley/skills/pull/1): `ai-audit`, a Claude Code plugin that flags AI-generated language patterns in academic manuscripts
+
+**Research code**
+
+- [compass](https://github.com/JR-DIGITAL/compass): code of the paper on low-cost cocoa mapping in Côte d'Ivoire and Ghana with geospatial foundation model embeddings
